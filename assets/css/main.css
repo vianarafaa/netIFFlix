@@ -1,0 +1,206 @@
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+}
+
+a {
+    display: block;
+    text-decoration: none;
+}
+
+.container {
+    margin: 0 auto;
+    max-width: 400px;
+    width: 100%;
+}
+
+.navbar {
+    background-color: #bef1c6;
+    width: 100%;
+}
+
+.navbar__container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 1rem;
+}
+
+.navbar__list {
+    display: none;
+}
+
+.navbar__logo {
+    max-width: 50px;
+}
+
+.navbar__icons {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.navbar__icon {
+    max-width: 30px;
+}
+
+section {
+    margin-bottom: 1rem;
+}
+
+.section-title {
+    margin-bottom: 0.5rem;
+}
+
+.destaque {
+    margin: 1rem 0 3rem;
+}
+
+.carrossel-container {
+    position: relative;
+    width: 100%;
+}
+
+.carrossel {
+    display: flex;
+    gap: 1rem;
+    overflow: hidden;
+    width: 100%;
+}
+
+.carrossel__item {
+    flex: 0 0 auto;
+}
+
+.carrossel__img {
+    width: 200px;
+    display: block;
+    border-radius: 8px;
+}
+
+.destaques .carrossel__item {
+    flex: 0 0 100%;
+}
+
+.destaques .carrossel__img {
+    width: 100%;
+    display: block;
+    border-radius: 8px;
+}
+
+.carrossel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+
+    width: 40px;
+    height: 40px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: rgba(0, 0, 0, 0.4);
+    color: white;
+
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.carrossel-btn.anterior {
+    left: 10px;
+}
+
+.carrossel-btn.proximo {
+    right: 10px;
+}
+
+.carrossel-btn:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.navbar__footer {
+    width: 100%;
+    padding: 1rem;
+    background-color: #bef1c6;
+}
+
+.navbar__footer__list {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+}
+
+.footer-text {
+    color: #32a242;
+    font-size: 1.2rem;
+}
+
+@media screen and (min-width: 1024px) {
+    .container {
+        max-width: 1200px;
+    }
+
+    .navbar__left {
+        display: flex;
+        gap: 2rem;
+    }
+
+    .navbar__list {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        list-style: none;
+        gap: 2rem;
+    }
+
+    .navbar-text {
+        color: #32a242;
+        font-size: 1.5rem;
+    }
+
+    .section-title {
+        margin-bottom: 1rem;
+        font-size: 1.5rem;
+    }
+
+    .carrossel {
+        gap: 2rem;
+    }
+
+    .carrossel__img {
+        width: 300px;
+    }
+
+    .destaques .carrossel__img {
+        width: 100%;
+    }
+
+    footer {
+        display: none;
+    }
+}
