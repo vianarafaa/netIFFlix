@@ -1,0 +1,38 @@
+.titulo {
+    display: flex;
+    flex-direction: column;
+}
+
+iframe {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    display: block;
+    margin: 1rem 0;
+    aspect-ratio: 16 / 9;
+}
+
+.botão__assistir {
+    background-color: #32a242;
+    padding: 1rem;
+    border: none;
+    width: 100%;
+    cursor: pointer;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.sinopse {
+    margin-top: 1rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+p {
+    font-size: 1.275rem;
+    margin: 0.675rem 0 2rem 0;
+}

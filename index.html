@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -16,27 +16,27 @@
         <script src="assets/scripts/main.js" defer></script>
     </head>
     <body>
-        <head>
+        <header>
             <nav class="navbar">
                 <div class="navbar__container">
                     <div class="navbar__left">
                         <h1>
-                            <a href="#"><img src="assets/img/logo.png" alt="Logo NetIFFlix" class="navbar__logo" /></a>
+                            <a href="index.html"><img src="assets/img/logo.png" alt="Logo NetIFFlix" class="navbar__logo" /></a>
                         </h1>
                         <ul class="navbar__list">
                             <li>
-                                <a href="#">
-                                    <h3 class="navbar-text">Início</h3>
+                                <a href="../../index.html">
+                                    <h2 class="navbar-text">Início</h2>
                                 </a>
                             </li>
                             <li>
                                 <a target="_blank" href="https://instagram.com/orafahv">
-                                    <h3 class="navbar-text">Séries</h3>
+                                    <h2 class="navbar-text">Séries</h2>
                                 </a>
                             </li>
                             <li>
                                 <a href="#">
-                                    <h3 class="navbar-text">Filmes</h3>
+                                    <h2 class="navbar-text">Filmes</h2>
                                 </a>
                             </li>
                         </ul>
@@ -50,33 +50,46 @@
                             </li>
                             <li>
                                 <a href="#">
-                                    <img src="assets/img/fav.png" alt="ícone de busca" class="navbar__icon" />
+                                    <img src="assets/img/fav.png" alt="ícone de favoritos" class="navbar__icon" />
                                 </a>
                             </li>
                             <li>
                                 <a href="#">
-                                    <img src="assets/img/perfil.png" alt="ícone de busca" class="navbar__icon" />
+                                    <img src="assets/img/perfil.png" alt="ícone de perfil" class="navbar__icon" />
                                 </a>
                             </li>
                         </ul>
                     </div>
                 </div>
             </nav>
-        </head>
+        </header>
         <main class="container">
             <section class="destaque">
                 <div class="carrossel-container">
                     <button class="carrossel-btn anterior">‹</button>
                     <div class="carrossel destaques">
-                        <div class="carrossel__item"><img src="assets/img/posters/avatar-poster.png" alt="" class="carrossel__img" /></div>
                         <div class="carrossel__item">
-                            <img src="assets/img/posters/princess-mononoke-poster.webp" alt="" class="carrossel__img" />
+                            <a href="pages/series/avatar.html"
+                                ><img src="assets/img/posters/avatar-poster.png" alt="Poster Avatar" class="carrossel__img"
+                            /></a>
                         </div>
                         <div class="carrossel__item">
-                            <img src="assets/img/posters/jogos-vorazes-poster.jpg" alt="" class="carrossel__img" />
+                            <a href="pages/filmes/pmononoke.html"
+                                ><img
+                                    src="assets/img/posters/princess-mononoke-poster.webp"
+                                    alt="Poster Princess Mononoke"
+                                    class="carrossel__img"
+                            /></a>
                         </div>
                         <div class="carrossel__item">
-                            <img src="assets/img/posters/kill-bill-poster.jpg" alt="" class="carrossel__img" />
+                            <a href="pages/filmes/jogos-vorazes.html"
+                                ><img src="assets/img/posters/jogos-vorazes-poster.jpg" alt="Poster Jogos Vorazes" class="carrossel__img"
+                            /></a>
+                        </div>
+                        <div class="carrossel__item">
+                            <a href="pages/filmes/kill-bill.html"
+                                ><img src="assets/img/posters/kill-bill-poster.jpg" alt="Poster Kill Bill" class="carrossel__img"
+                            /></a>
                         </div>
                     </div>
                     <button class="carrossel-btn proximo">›</button>
@@ -87,17 +100,41 @@
                 <div class="carrossel-container">
                     <button class="carrossel-btn anterior">‹</button>
                     <div class="carrossel">
-                        <div class="carrossel__item"><img src="assets/img/posters/ctsd-poster.jpg" alt="" class="carrossel__img" /></div>
-                        <div class="carrossel__item"><img src="assets/img/posters/got-poster.jpg" alt="" class="carrossel__img" /></div>
-                        <div class="carrossel__item"><img src="assets/img/posters/frieren-poster.jpg" alt="" class="carrossel__img" /></div>
                         <div class="carrossel__item">
-                            <img src="assets/img/posters/kill-bill-poster.jpg" alt="" class="carrossel__img" />
+                            <a href="pages/filmes/ctsd.html"
+                                ><img
+                                    src="assets/img/posters/ctsd-poster.jpg"
+                                    alt="Poster Como Treinar o Seu Dragão"
+                                    class="carrossel__img"
+                            /></a>
                         </div>
                         <div class="carrossel__item">
-                            <img src="assets/img/posters/princess-mononoke-poster.webp" alt="" class="carrossel__img" />
+                            <a href="pages/series/got.html"
+                                ><img src="assets/img/posters/got-poster.jpg" alt="Poster Game of Thrones" class="carrossel__img"
+                            /></a>
                         </div>
                         <div class="carrossel__item">
-                            <img src="assets/img/posters/jogos-vorazes-poster.jpg" alt="" class="carrossel__img" />
+                            <a href="pages/series/frieren.html"
+                                ><img src="assets/img/posters/frieren-poster.jpg" alt="Poster Frieren" class="carrossel__img"
+                            /></a>
+                        </div>
+                        <div class="carrossel__item">
+                            <a href="pages/filmes/kill-bill.html"
+                                ><img src="assets/img/posters/kill-bill-poster.jpg" alt="Poster Kill Bill" class="carrossel__img"
+                            /></a>
+                        </div>
+                        <div class="carrossel__item">
+                            <a href="pages/filmes/pmononoke.html"
+                                ><img
+                                    src="assets/img/posters/princess-mononoke-poster.webp"
+                                    alt="Poster Princess Mononoke"
+                                    class="carrossel__img"
+                            /></a>
+                        </div>
+                        <div class="carrossel__item">
+                            <a href="pages/filmes/jogos-vorazes.html"
+                                ><img src="assets/img/posters/jogos-vorazes-poster.jpg" alt="Poster Jogos Vorazes" class="carrossel__img"
+                            /></a>
                         </div>
                     </div>
                     <button class="carrossel-btn proximo">›</button>
@@ -108,18 +145,42 @@
                 <div class="carrossel-container">
                     <button class="carrossel-btn anterior">‹</button>
                     <div class="carrossel">
-                        <div class="carrossel__item"><img src="assets/img/posters/friends-poster.jpg" alt="" class="carrossel__img" /></div>
                         <div class="carrossel__item">
-                            <img src="assets/img/posters/princess-mononoke-poster.webp" alt="" class="carrossel__img" />
+                            <a href="pages/series/friends.html"
+                                ><img src="assets/img/posters/friends-poster.jpg" alt="Poster Friends" class="carrossel__img"
+                            /></a>
                         </div>
                         <div class="carrossel__item">
-                            <img src="assets/img/posters/jogos-vorazes-poster.jpg" alt="" class="carrossel__img" />
+                            <a href="pages/filmes/pmononoke.html"
+                                ><img
+                                    src="assets/img/posters/princess-mononoke-poster.webp"
+                                    alt="Poster Princess Mononoke"
+                                    class="carrossel__img"
+                            /></a>
                         </div>
                         <div class="carrossel__item">
-                            <img src="assets/img/posters/avatar-poster.png" alt="" class="carrossel__img" />
+                            <a href="pages/filmes/jogos-vorazes.html"
+                                ><img src="assets/img/posters/jogos-vorazes-poster.jpg" alt="Poster Jogos Vorazes" class="carrossel__img"
+                            /></a>
                         </div>
-                        <div class="carrossel__item"><img src="assets/img/posters/ctsd-poster.jpg" alt="" class="carrossel__img" /></div>
-                        <div class="carrossel__item"><img src="assets/img/posters/got-poster.jpg" alt="" class="carrossel__img" /></div>
+                        <div class="carrossel__item">
+                            <a href="pages/series/avatar.html"
+                                ><img src="assets/img/posters/avatar-poster.png" alt="Poster Avatar" class="carrossel__img"
+                            /></a>
+                        </div>
+                        <div class="carrossel__item">
+                            <a href="pages/filmes/ctsd.html"
+                                ><img
+                                    src="assets/img/posters/ctsd-poster.jpg"
+                                    alt="Poster Como Treinar o Seu Dragão"
+                                    class="carrossel__img"
+                            /></a>
+                        </div>
+                        <div class="carrossel__item">
+                            <a href="pages/series/got.html"
+                                ><img src="assets/img/posters/got-poster.jpg" alt="Poster Game of Thrones" class="carrossel__img"
+                            /></a>
+                        </div>
                     </div>
                     <button class="carrossel-btn proximo">›</button>
                 </div>
@@ -130,18 +191,37 @@
                     <button class="carrossel-btn anterior">‹</button>
                     <div class="carrossel">
                         <div class="carrossel__item">
-                            <img src="assets/img/posters/jogos-vorazes-poster.jpg" alt="" class="carrossel__img" />
+                            <a href="pages/filmes/jogos-vorazes.html"
+                                ><img src="assets/img/posters/jogos-vorazes-poster.jpg" alt="Poster Jogos Vorazes" class="carrossel__img"
+                            /></a>
                         </div>
                         <div class="carrossel__item">
-                            <img src="assets/img/posters/the-mandalorian-poster.png" alt="" class="carrossel__img" />
+                            <a href="pages/series/the-mandalorian.html"
+                                ><img
+                                    src="assets/img/posters/the-mandalorian-poster.png"
+                                    alt="Poster The Mandalorian"
+                                    class="carrossel__img"
+                            /></a>
                         </div>
-                        <div class="carrossel__item"><img src="assets/img/posters/tmep-poster.jpg" alt="" class="carrossel__img" /></div>
                         <div class="carrossel__item">
-                            <img src="assets/img/posters/got-poster.jpg" alt="" class="carrossel__img" />
+                            <a href="pages/filmes/tmep.html"
+                                ><img src="assets/img/posters/tmep-poster.jpg" alt="Poster Todo Mundo Em Pânico" class="carrossel__img"
+                            /></a>
                         </div>
-                        <div class="carrossel__item"><img src="assets/img/posters/frieren-poster.jpg" alt="" class="carrossel__img" /></div>
                         <div class="carrossel__item">
-                            <img src="assets/img/posters/kill-bill-poster.jpg" alt="" class="carrossel__img" />
+                            <a href="pages/series/got.html"
+                                ><img src="assets/img/posters/got-poster.jpg" alt="Poster Game of Thrones" class="carrossel__img"
+                            /></a>
+                        </div>
+                        <div class="carrossel__item">
+                            <a href="pages/series/frieren.html"
+                                ><img src="assets/img/posters/frieren-poster.jpg" alt="Poster Frieren" class="carrossel__img"
+                            /></a>
+                        </div>
+                        <div class="carrossel__item">
+                            <a href="pages/filmes/kill-bill.html"
+                                ><img src="assets/img/posters/kill-bill-poster.jpg" alt="Poster Kill Bill" class="carrossel__img"
+                            /></a>
                         </div>
                     </div>
                     <button class="carrossel-btn proximo">›</button>
@@ -152,7 +232,7 @@
             <nav class="navbar__footer">
                 <ul class="navbar__footer__list">
                     <li>
-                        <a href="#">
+                        <a href="../../index.html">
                             <h3 class="footer-text">Início</h3>
                         </a>
                     </li>

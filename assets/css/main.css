@@ -1,6 +1,7 @@
 html,
 body {
     min-height: 100%;
+    background-color: #ececec;
 }
 
 body {
@@ -109,6 +110,10 @@ section {
     width: 100%;
     display: block;
     border-radius: 8px;
+}
+
+.destaques .carrossel__img:hover {
+    scale: 1;
 }
 
 .carrossel-btn {
